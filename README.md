@@ -1,0 +1,1 @@
+# Rocky9.8-cis-Wazuh-sca-hardening
